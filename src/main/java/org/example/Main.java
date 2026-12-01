@@ -1,6 +1,6 @@
 package org.example;
 
-import org.example.advent.of.code.day14.Day14a;
+import org.example.advent.of.code2025.day14.Day14a;
 
 
 public class Main {
